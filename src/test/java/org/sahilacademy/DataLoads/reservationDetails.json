@@ -1,0 +1,14 @@
+[
+  {
+    "origin": "MAA",
+    "destination": "HYD",
+    "fromSecond": "BLR",
+    "toSecond": "DEL"
+  },
+  {
+    "origin": "AMD",
+    "destination": "GOI",
+    "fromSecond": "HYD",
+    "toSecond": "DEL"
+  }
+]
